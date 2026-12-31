@@ -1,0 +1,312 @@
+[
+  {
+    "year": 2027,
+    "title": "Extended finite element method for linearized buckling analysis of folded plate structures",
+    "authors": [
+      "A. Zisimos",
+      "A. Marzok",
+      "H. Waisman"
+    ],
+    "venue": "International Journal of Solids and Structures, 343, 114394",
+    "doi": "10.1016/j.ijsolstr.2026.114394"
+  },
+  {
+    "year": 2026,
+    "title": "Multi-dimensional topology optimization of beams considering sectional-longitudinal coupling",
+    "authors": [
+      "C. Kostopoulos",
+      "A. Marzok",
+      "H. Waisman"
+    ],
+    "venue": "Computer Methods in Applied Mechanics and Engineering, 456, 118956",
+    "doi": "10.1016/j.cma.2026.118956"
+  },
+  {
+    "year": 2026,
+    "title": "Aeroelastic instability of panels with local rotational and translational discontinuities",
+    "authors": [
+      "A. Marzok"
+    ],
+    "venue": "AIAA Journal",
+    "doi": "10.2514/1.J066974"
+  },
+  {
+    "year": 2026,
+    "title": "XFEM approach for folded plate structures with global enrichment functions",
+    "authors": [
+      "A. Zisimos",
+      "A. Marzok",
+      "H. Waisman"
+    ],
+    "venue": "Thin-Walled Structures, 114816",
+    "doi": "10.1016/j.tws.2026.114816"
+  },
+  {
+    "year": 2026,
+    "title": "Simultaneous layout and shape optimization of thin-walled beams with buckling considerations",
+    "authors": [
+      "A. Marzok"
+    ],
+    "venue": "Thin-Walled Structures, 219, 114206",
+    "doi": "10.1016/j.tws.2025.114206"
+  },
+  {
+    "year": 2025,
+    "title": "Global-local XFEM approach for the analysis of cracked thin-walled beams",
+    "authors": [
+      "G. Agarwal",
+      "A. Marzok",
+      "H. Waisman"
+    ],
+    "venue": "Engineering Fracture Mechanics, 327, 111448",
+    "doi": "10.1016/j.engfracmech.2025.111448"
+  },
+  {
+    "year": 2025,
+    "title": "A new approach for topology optimization with design-following Neumann boundary conditions",
+    "authors": [
+      "C. Kostopoulos",
+      "A. Marzok",
+      "H. Waisman"
+    ],
+    "venue": "Computer Methods in Applied Mechanics and Engineering, 445",
+    "doi": "10.1016/j.cma.2025.118122"
+  },
+  {
+    "year": 2025,
+    "title": "Isogeometric finite volume method for heat transfer simulations on curved spline-based geometries",
+    "authors": [
+      "E. Shakur",
+      "A. Marzok"
+    ],
+    "venue": "Engineering with Computers, 41(5), 3365–3389",
+    "doi": null
+  },
+  {
+    "year": 2025,
+    "title": "Extended finite volume method for problems with arbitrary discontinuities",
+    "authors": [
+      "A. Marzok"
+    ],
+    "venue": "Computational Mechanics, 76(4), 1211–1232",
+    "doi": null
+  },
+  {
+    "year": 2025,
+    "title": "Efficient XFEM/GFEM approach for the analysis of thick plates utilizing global enrichments",
+    "authors": [
+      "A. Zisimos",
+      "A. Marzok",
+      "H. Waisman"
+    ],
+    "venue": "International Journal for Numerical Methods in Engineering, 126(17), e70101",
+    "doi": "10.1002/nme.70101"
+  },
+  {
+    "year": 2025,
+    "title": "Simultaneous sizing and topology optimization of extruded elastic thin-walled beams",
+    "authors": [
+      "A. Marzok"
+    ],
+    "venue": "Computers & Structures, 311, 107689",
+    "doi": "10.1016/j.compstruc.2025.107689"
+  },
+  {
+    "year": 2025,
+    "title": "Rocking seismic resisting systems: concepts, analysis, design, and applicability to irregular buildings",
+    "authors": [
+      "A. Marzok",
+      "O. Idels",
+      "O. Lavan"
+    ],
+    "venue": "Seismic Behaviour and Design of Irregular and Complex Civil Structures V",
+    "doi": "10.1007/978-3-031-84220-7_1"
+  },
+  {
+    "year": 2025,
+    "title": "Topology optimization of beams’ cross-sectional properties considering torsional and warping behavior",
+    "authors": [
+      "C. Kostopoulos",
+      "A. Marzok",
+      "H. Waisman"
+    ],
+    "venue": "Structural and Multidisciplinary Optimization, 68(2), 28",
+    "doi": null
+  },
+  {
+    "year": 2024,
+    "title": "Globally enriched XFEM/GFEM approach for cracked beams",
+    "authors": [
+      "A. Marzok",
+      "H. Waisman"
+    ],
+    "venue": "Thin-Walled Structures, 203, 112224",
+    "doi": "10.1016/j.tws.2024.112224"
+  },
+  {
+    "year": 2024,
+    "title": "Sensitivity analysis of double-interface rocking walls with additional hysteretic and viscous dampers",
+    "authors": [
+      "S. Labò",
+      "A. Marzok",
+      "A. Belleri",
+      "O. Lavan",
+      "M. Bianchessi"
+    ],
+    "venue": "Proceedings of the 18th World Conference on Earthquake Engineering",
+    "doi": null
+  },
+  {
+    "year": 2024,
+    "title": "Topology optimization of extruded beams modeled with the XFEM for maximizing their natural frequencies",
+    "authors": [
+      "A. Marzok",
+      "H. Waisman"
+    ],
+    "venue": "Mechanics Research Communications, 135, 104234",
+    "doi": "10.1016/j.mechrescom.2023.104234"
+  },
+  {
+    "year": 2024,
+    "title": "XFEM/GFEM based approach for topology optimization of extruded beams with enhanced buckling resistance",
+    "authors": [
+      "A. Marzok",
+      "H. Waisman"
+    ],
+    "venue": "Computer Methods in Applied Mechanics and Engineering, 418, 116541",
+    "doi": "10.1016/j.cma.2023.116541"
+  },
+  {
+    "year": 2023,
+    "title": "XFEM based method for buckling analysis of thin-walled beams",
+    "authors": [
+      "A. Marzok",
+      "H. Waisman"
+    ],
+    "venue": "Thin-Walled Structures, 189, 110942",
+    "doi": "10.1016/j.tws.2023.110942"
+  },
+  {
+    "year": 2023,
+    "title": "Efficient XFEM approach for the analysis of thin-walled beams",
+    "authors": [
+      "A. Marzok",
+      "T. DeGanyar",
+      "H. Waisman"
+    ],
+    "venue": "Engineering Structures, 285, 116068",
+    "doi": "10.1016/j.engstruct.2023.116068"
+  },
+  {
+    "year": 2023,
+    "title": "Optimal seismic design of multiple-rocking steel concentrically-braced frames in 3D irregular buildings",
+    "authors": [
+      "A. Marzok",
+      "O. Lavan"
+    ],
+    "venue": "Computers & Structures, 280, 107001",
+    "doi": "10.1016/j.compstruc.2023.107001"
+  },
+  {
+    "year": 2023,
+    "title": "Optimal seismic design of controlled coupled multiple rocking systems with viscous dampers in irregular buildings",
+    "authors": [
+      "A. Marzok",
+      "O. Lavan"
+    ],
+    "venue": "Journal of Structural Engineering, 149(2), 04022232",
+    "doi": "10.1061/jsendh.steng-11651"
+  },
+  {
+    "year": 2022,
+    "title": "Optimization based seismic design of self-centering concentrically braced frames",
+    "authors": [
+      "A. Marzok",
+      "O. Lavan"
+    ],
+    "venue": "International Conference on the Behaviour of Steel Structures in Seismic Areas (STESSA)",
+    "doi": null
+  },
+  {
+    "year": 2022,
+    "title": "Topology optimization of multiple-rocking concentrically braced frames subjected to earthquakes",
+    "authors": [
+      "A. Marzok",
+      "O. Lavan"
+    ],
+    "venue": "Structural and Multidisciplinary Optimization, 65(4), 104",
+    "doi": "10.1007/s00158-022-03192-2"
+  },
+  {
+    "year": 2022,
+    "title": "Retrofitting of irregular structures for seismic loads using rocking walls",
+    "authors": [
+      "A. Marzok",
+      "O. Lavan"
+    ],
+    "venue": "Seismic Behaviour and Design of Irregular and Complex Civil Structures IV",
+    "doi": "10.1007/978-3-030-83221-6_13"
+  },
+  {
+    "year": 2021,
+    "title": "Seismic design of multiple-rocking systems: a gradient-based optimization approach",
+    "authors": [
+      "A. Marzok",
+      "O. Lavan"
+    ],
+    "venue": "Earthquake Engineering & Structural Dynamics, 50(13), 3460–3482",
+    "doi": "10.1002/eqe.3518"
+  },
+  {
+    "year": 2021,
+    "title": "Mixed Lagrangian formalism for dynamic analysis of self-centering systems",
+    "authors": [
+      "A. Marzok",
+      "O. Lavan"
+    ],
+    "venue": "Earthquake Engineering & Structural Dynamics, 50(4), 998–1019",
+    "doi": "10.1002/eqe.3357"
+  },
+  {
+    "year": 2020,
+    "title": "Predictions of moment and deflection capacities of RC shear walls by different analytical models",
+    "authors": [
+      "A. Marzok",
+      "O. Lavan",
+      "A.N. Dancygier"
+    ],
+    "venue": "Structures, 26, 105–127",
+    "doi": "10.1016/j.istruc.2020.03.059"
+  },
+  {
+    "year": 2020,
+    "title": "Dynamic analysis of self-centering concentrically braced frames within the mixed Lagrangian formulation",
+    "authors": [
+      "A. Marzok",
+      "O. Lavan"
+    ],
+    "venue": "17th World Conference on Earthquake Engineering",
+    "doi": null
+  },
+  {
+    "year": 2020,
+    "title": "Isogeometric finite volume method for linear elasticity",
+    "authors": [
+      "A. Marzok",
+      "E. Shakur"
+    ],
+    "venue": "Engineering Archive (preprint)",
+    "doi": null
+  },
+  {
+    "year": 2019,
+    "title": "A simple expression to evaluate bending capacity and compression zone height of rectangular RC wall sections",
+    "authors": [
+      "A. Marzok",
+      "O. Lavan",
+      "A.N. Dancygier"
+    ],
+    "venue": "FIB 2018 - Proceedings for the 2018 fib Congress: Better, Smarter, Stronger",
+    "doi": null
+  }
+]

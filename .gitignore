@@ -1,0 +1,7 @@
+# Private source material: never upload
+Publications/
+TechnionPage.txt
+scholarPage.txt
+.DS_Store
+Students/
+*.pptx
