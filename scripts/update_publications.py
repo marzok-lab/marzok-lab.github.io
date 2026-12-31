@@ -6,6 +6,7 @@ data/publications.json is the master list. Entries there are never changed,
 except that a missing DOI is filled in when ORCID has one for the same title.
 Works found on ORCID but not in the list are added, with authors, volume and
 pages taken from Crossref. To hide a work, keep its entry and set "hidden": true.
+For a work without a DOI, set "url" to link its title to another page.
 
 Uses only the Python standard library. Run:  python3 scripts/update_publications.py
 """
@@ -104,8 +105,9 @@ def from_crossref(w):
 def render_item(p, venue):
     esc = lambda s: html.escape(s, quote=True)
     title = esc(p["title"])
-    if p.get("doi"):
-        title = f'<a href="https://doi.org/{esc(p["doi"])}">{title}</a>'
+    link = f'https://doi.org/{p["doi"]}' if p.get("doi") else p.get("url")
+    if link:
+        title = f'<a href="{esc(link)}">{title}</a>'
     authors = ", ".join(f'<span class="me">{esc(a)}</span>' if ME in a else esc(a)
                         for a in p["authors"])
     return (f'        <li><span class="title">{title}</span><span class="authors">{authors}</span>'
