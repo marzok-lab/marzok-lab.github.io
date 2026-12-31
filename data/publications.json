@@ -134,6 +134,16 @@
     "doi": "10.1007/s00158-024-03952-2"
   },
   {
+    "year": 2025,
+    "title": "Isogeometric finite volume method for linear elasticity",
+    "authors": [
+      "A. Marzok",
+      "E. Shakur"
+    ],
+    "venue": "Engineering Archive (preprint)",
+    "doi": "10.31224/5418"
+  },
+  {
     "year": 2024,
     "title": "Globally enriched XFEM/GFEM approach for cracked beams",
     "authors": [
@@ -288,16 +298,6 @@
     "venue": "17th World Conference on Earthquake Engineering",
     "doi": null,
     "url": "https://www.researchgate.net/publication/345680956_DYNAMIC_ANALYSIS_OF_SELF-CENTERING_CONCENTRICALLY_BRACED_FRAMES_WITHIN_THE_MIXED_LAGRANGIAN_FORMULATION"
-  },
-  {
-    "year": 2020,
-    "title": "Isogeometric finite volume method for linear elasticity",
-    "authors": [
-      "A. Marzok",
-      "E. Shakur"
-    ],
-    "venue": "Engineering Archive (preprint)",
-    "doi": "10.31224/5418"
   },
   {
     "year": 2019,
