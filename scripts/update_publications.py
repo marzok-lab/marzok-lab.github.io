@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Sync the publication list with ORCID and rebuild publications.html.
+"""Sync the publication list with ORCID and rebuild publications.html,
+plus the "Recent publications" list on index.html.
 
 data/publications.json is the master list. Entries there are never changed,
 except that a missing DOI is filled in when ORCID has one for the same title.
@@ -21,6 +22,8 @@ ME = "Marzok"
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "publications.json"
 PAGE = ROOT / "publications.html"
+HOME = ROOT / "index.html"
+RECENT = 5  # number of publications shown on the home page
 START, END = "<!-- PUBLICATIONS:START -->", "<!-- PUBLICATIONS:END -->"
 UA = "group-website-publication-sync/1.0"
 
@@ -98,21 +101,41 @@ def from_crossref(w):
     return entry
 
 
-def render(pubs):
+def render_item(p, venue):
     esc = lambda s: html.escape(s, quote=True)
+    title = esc(p["title"])
+    if p.get("doi"):
+        title = f'<a href="https://doi.org/{esc(p["doi"])}">{title}</a>'
+    authors = ", ".join(f'<span class="me">{esc(a)}</span>' if ME in a else esc(a)
+                        for a in p["authors"])
+    return (f'        <li><span class="title">{title}</span><span class="authors">{authors}</span>'
+            f'<span class="venue">{esc(venue)}</span></li>')
+
+
+def render(pubs):
     out, years = [], sorted({p["year"] for p in pubs if p.get("year")}, reverse=True)
     for y in years:
         out.append(f'      <h2 class="year">{y}</h2>\n      <ol class="pubs">')
-        for p in (p for p in pubs if p.get("year") == y):
-            title = esc(p["title"])
-            if p.get("doi"):
-                title = f'<a href="https://doi.org/{esc(p["doi"])}">{title}</a>'
-            authors = ", ".join(f'<span class="me">{esc(a)}</span>' if ME in a else esc(a)
-                                for a in p["authors"])
-            out.append(f'        <li><span class="title">{title}</span><span class="authors">{authors}</span>'
-                       f'<span class="venue">{esc(p["venue"])}</span></li>')
+        out += [render_item(p, p["venue"]) for p in pubs if p.get("year") == y]
         out.append("      </ol>")
     return "\n".join(out)
+
+
+def render_recent(pubs):
+    """Newest works, with "Journal, year" instead of volume and pages."""
+    newest = sorted((p for p in pubs if p.get("year")), key=lambda p: -p["year"])[:RECENT]
+    items = [render_item(p, ", ".join(x for x in (re.sub(r",\s*\d.*$", "", p["venue"]), str(p["year"])) if x))
+             for p in newest]
+    return "\n".join(['      <ol class="pubs">', *items, "      </ol>"])
+
+
+def replace_block(path, content):
+    page = path.read_text(encoding="utf-8")
+    if START not in page or END not in page:
+        sys.exit(f"Publication markers not found in {path.name}")
+    block = f"{START}\n{content}\n      {END}"
+    path.write_text(re.sub(re.escape(START) + ".*?" + re.escape(END), lambda _: block, page, flags=re.S),
+                    encoding="utf-8")
 
 
 def main():
@@ -141,10 +164,9 @@ def main():
         print(f"  added: {entry['year']} {entry['title']}")
     DATA.write_text(json.dumps(pubs, indent=2, ensure_ascii=False) + "\n")
 
-    page = PAGE.read_text()
-    block = f"{START}\n{render([p for p in pubs if not p.get('hidden')])}\n      {END}"
-    page = re.sub(re.escape(START) + ".*?" + re.escape(END), lambda _: block, page, flags=re.S)
-    PAGE.write_text(page)
+    visible = [p for p in pubs if not p.get("hidden")]
+    replace_block(PAGE, render(visible))
+    replace_block(HOME, render_recent(visible))
     print(f"{added} new publication(s); {len(pubs)} in the list.")
 
 
